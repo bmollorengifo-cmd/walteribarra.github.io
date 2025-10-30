@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Barbershop | Cortes Clásicos y Modernos | Reserva Online</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+    <header>
+        <div id="logo">
+            <a href="index.html">The Barbershop</a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#servicios">Servicios y Precios</a></li>
+                <li><a href="#galeria">Galería de Trabajos</a></li>
+                <li><a href="#equipo">Nuestro Equipo</a></li>
+                <li><a href="#contacto">Contacto y Horarios</a></li>
+                <li><a href="#reservar" class="btn-reserva">¡Reservar Cita!</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-contenido">
+                <h1>El Arte de la Barba y el Cabello</h1>
+                <h2>Tradición y Estilo en The Barbershop</h2>
+                <a href="#reservar" class="btn-principal">RESERVA TU TURNO AHORA</a>
+            </div>
+        </section>
+
+        <section id="servicios">
+            <div class="contenedor">
+                <h2>Nuestros Servicios</h2>
+                <p class="subtitulo">Una experiencia completa para el cuidado masculino.</p>
+                <div class="lista-servicios">
+                    <article>
+                        <h3>Corte Clásico</h3>
+                        <p>El corte tradicional, siempre a la moda. 40bs</p>
+                    </article>
+                    <article>
+                        <h3>Arreglo de Barba con Navaja</h3>
+                        <p>Afeitado profesional con toallas calientes. 60bs</p>
+                    </article>
+                    <article>
+                        <h3>Pack Completo</h3>
+                        <p>Corte + Arreglo de Barba. ¡Precio especial! 100bs</p>
+                    </article>
+                </div>
+                <a href="#reservar" class="btn-secundario">Ver Lista Completa</a>
+            </div>
+        </section>
+
+        <section id="galeria">
+            <div class="contenedor">
+                <h2>Nuestro Portafolio</h2>
+                <p class="subtitulo">Mira nuestro trabajo. La calidad habla por sí sola.</p>
+                <div class="grid-galeria">
+                    <h2>Nuestro espacio</h2>
+                    <img src="perfil.jpg" alt="Corte de cabello moderno">
+                     <h2>Nuestras herramientas</h2>
+                    <img src="herramientas.jpg" alt="Arreglo de barba perfilado">
+                     <h2>Nuestro servicio al cliente</h2>
+                    <img src="interior.jpg" alt="Interior de la barbería">
+                </div>
+            </div>
+        </section>
+
+        <section id="reservar">
+            <div class="contenedor">
+                <h2>Reserva tu Cita Fácil</h2>
+                <p>Selecciona tu servicio y barbero favorito.</p>
+                <form action="/procesar-reserva" method="POST" class="formulario-reserva">
+                    <label for="servicio">Servicio:</label>
+                    <select id="servicio" name="servicio">
+                        <option value="corte">Corte de Cabello</option>
+                        <option value="barba">Arreglo de Barba</option>
+                    </select>
+                    <label for="fecha">Fecha y Hora:</label>
+                    <input type="datetime-local" id="fecha" name="fecha" required>
+                    <button type="submit" class="btn-principal">CONFIRMAR RESERVA</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="testimonios">
+            <div class="contenedor">
+                <h2>Lo que Dicen Nuestros Clientes</h2>
+                <div class="testimonio-caja">
+                    <p>"El mejor afeitado que he tenido en años. El ambiente es genial."</p>
+                    <span>— Juan P.</span>
+                </div>
+                </div>
+        </section>
+
+        <section id="contacto">
+            <div class="contenedor">
+                <h2>¿Dónde Encontrarnos?</h2>
+                <div class="info-contacto">
+                    <p><strong>Dirección:</strong> Diagonal Jaime Mendoza #123, Ciudad.</p>
+                    <p><strong>Teléfono:</strong> 63381398</p>
+                    <p><strong>Horario:</strong> Mar - Sáb: 10:00 - 20:00</p>
+                    <div class="mapa">
+                         <p>[Espacio para el Mapa de Google Maps]</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="contenedor-footer">
+            <p>&copy; 2025 The Barbershop. Todos los derechos reservados.</p>
+            <div class="redes-sociales">
+                <a href="#">Instagram</a> | 
+                <a href="#">Facebook</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
